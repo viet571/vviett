@@ -1,0 +1,163 @@
+
+/* -------------------------
+   Skip to Main Content
+--------------------------*/
+.skip {
+    position: absolute;
+    top: 10px;
+    left: -999px;
+    background-color: #ffffff;
+    padding: 12px 18px;
+    border: 2px solid #222;
+    z-index: 9999;
+    font-size: 16px;
+}
+
+.skip:focus {
+    left: 10px;
+}
+
+/* -------------------------
+   Global
+--------------------------*/
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: #f4f4f7;
+    color: #222;
+}
+
+main {
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #2d4c7c;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* -------------------------
+   Navigation
+--------------------------*/
+header {
+    background: #2d4c7c;
+    padding: 15px 0;
+    color: white;
+}
+
+nav {
+    display: inline-block;
+    width: 80%;
+    margin-left: 10%;
+}
+
+nav img {
+    width: 10%;
+    vertical-align: middle;
+}
+
+nav ul {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 20px;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 10px;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+/* -------------------------
+   Grid Layout
+--------------------------*/
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-around;
+    row-gap: 30px;
+    margin-top: 25px;
+}
+
+.grid img {
+    width: 100%;
+    border-radius: 6px;
+    border: 3px solid #2d4c7c;
+}
+
+/* -------------------------
+   Flex Layout
+--------------------------*/
+.flex {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.flex img {
+    width: 30%;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 3px solid #2d4c7c;
+}
+
+/* -------------------------
+   Form Styling
+--------------------------*/
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    max-width: 400px;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 4px;
+    border: 1px solid #888;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #2d4c7c;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #183156;
+}
+
+/* -------------------------
+   Footer
+--------------------------*/
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #2d4c7c;
+    color: white;
+    margin-top: 40px;
+}
+
